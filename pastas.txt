@@ -1,0 +1,28 @@
+├── data/               # base de dados database.json 
+│   └── database.json
+├── src/                # codigo fonte principal
+│   ├── __init__.py
+│   ├── main.py         # onde o bot inicia
+│   ├── config.py       # configuracoes
+│   │
+│   ├── core/           # interfaces
+│   │   ├── __init__.py
+│   │   └── storage.py  # interface de armazenamento
+│   │
+│   ├── services/       # implementações
+│   │   ├── __init__.py
+│   │   └── json_db.py  # classe JsonStorage
+│   │
+│   ├── handlers/       # comandos do Telegram divididos por função 
+│   │   ├── __init__.py
+│   │   ├── admin.py    # Comandos exclusivos do ADM
+│   │   ├── catalog.py  # Lógica de exibição das bijuterias
+│   │   └── cart.py     # Lógica do carrinho e checkout
+│   │
+│   └── utils/          # Funções de ajuda (formatação de moeda, etc)
+│       └── helpers.py
+│
+├── assets/             # locais e etc
+├── requirements.txt    # Lista de bibliotecas
+├── .env                # Variáveis de ambiente
+└── pastas.txt          # Organizacao de pastas
